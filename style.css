@@ -95,8 +95,8 @@ video {
     content: 'EAT. DRINK. PLAY.';
     position: absolute;
     color: black;
-    top: -6px;
-    left: -6px;
+    top: -3px;
+    left: -2.2px;
     -webkit-text-stroke: 2px #95C11E;
     z-index: -1;
 }
@@ -123,6 +123,7 @@ video {
     width: 100%;
     overflow: hidden;
     position: relative;
+    margin-bottom: 70px;
 }
 
 #scroller-track {
@@ -166,4 +167,66 @@ video {
     to {
         transform: translateX(-50%);
     }
+}
+
+#about-us {
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    padding: 0 50px;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 10;
+}
+
+#about-us img {
+    height: 220px;
+    width: 220px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+#about-us-in {
+    width: 50%;
+    text-align: center;
+}
+
+#about-us-in h3 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+#about-us-in p {
+    font-size: 12px;
+    line-height: 26px;
+}
+
+#cards-container {
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 70px;
+}
+
+.cards {
+    height: 80%;
+    width: 24%;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+#card1{
+    background-image: url(./assets/card1.avif);
+}
+
+#card2{
+    background-image: url(./assets/card2.webp);
+}
+
+#card3{
+    background-image: url(./assets/card3.avif);
 }
