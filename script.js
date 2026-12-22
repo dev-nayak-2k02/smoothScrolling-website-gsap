@@ -31,5 +31,6 @@ gsap.to("#main", {
         start: "top -25%",
         end: "top -70%",
         scrub: 2
+
     }
 })
