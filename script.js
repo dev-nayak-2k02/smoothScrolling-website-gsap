@@ -1,6 +1,6 @@
 let crsr = document.querySelector('#cursor')
 let blur = document.querySelector('#cursor-blur');
-//for selection
+
 document.addEventListener("mousemove", function(dets){
     crsr.style.left = dets.x+"px";
     crsr.style.top = dets.y+"px";
