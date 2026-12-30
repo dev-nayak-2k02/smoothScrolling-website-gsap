@@ -8,6 +8,7 @@ document.addEventListener("mousemove", function(dets){
     blur.style.top = dets.y - 200 +"px";
 })
 
+//for smooth scrolling and stuff
 gsap.to('#nav', {
     y:0,
     backgroundColor:'#000',
