@@ -160,6 +160,7 @@ video {
     /* -webkit-text-stroke: 1.5px #95C11E; */
 }
 
+/* for scrollAnimation */
 @keyframes scroll {
     from {
         transform: translateX(0);
