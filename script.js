@@ -24,6 +24,7 @@ gsap.to('#nav', {
     }
 })
 
+//for background color changing effect
 gsap.to("#main", {
     backgroundColor : "#000",
     scrollTrigger: {
